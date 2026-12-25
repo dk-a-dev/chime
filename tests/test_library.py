@@ -177,3 +177,16 @@ def test_an_error_message_has_no_control_characters(tmp_path_factory):
     with pytest.raises(SystemExit) as error:
         cli.pack(["add", str(source)])
     assert "is a link" in str(error.value) and not library.CONTROL.search(str(error.value))
+
+
+def test_a_scene_of_the_user(home):
+    from vibenchime import art
+
+    (home / "scenes").mkdir()
+    (home / "scenes/mine.py").write_text("from vibenchime.art import scene\n\n@scene(sky=((1, 2, 3), (4, 5, 6)), accent='#ffffff')\ndef my_scene(art):\n    art.night()\n")
+    (home / "scenes/wrong.py").write_text("this is not python")
+    art.load_own()
+    try:
+        assert art.Art("my_scene", 40, 40).frame(0.1) is not None
+    finally:
+        art.SCENES.pop("my_scene")

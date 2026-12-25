@@ -11,6 +11,7 @@ A file of yours adds to the built-in data, or changes it. Delete the file, and t
 | `sounds/` | sounds for all themes; a file with a built-in name replaces that sound |
 | `voices.json` | more voices |
 | `calendar.json` | which theme starts on which day |
+| `scenes/*.py` | scenes that you draw yourself |
 
 ## Tags
 
@@ -79,3 +80,20 @@ Use the name in a line, or for all lines: `chime voice grandma`. The [list of Ko
 
 A date without a year is the same each year. Your rows win over the built-in calendar. The built-in dates of festivals that
 follow the moon can be one day different where you live.
+
+## Scenes
+
+A Python file in `scenes/` adds a scene. Then write its name in the field `scene` of a theme. chime runs this file, so use only
+files that you trust. A pack can never bring one.
+
+```python
+from vibenchime.art import scene
+
+
+@scene(sky=((10, 20, 60), (90, 60, 120)), accent="#ffc145")
+def desert(art):
+    art.night()
+    art.land(0, 0.8, 0.1, (200, 150, 90))
+```
+
+[CONTRIBUTING.md](../CONTRIBUTING.md) shows how a scene works.
