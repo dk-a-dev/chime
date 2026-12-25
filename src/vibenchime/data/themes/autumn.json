@@ -1,0 +1,21 @@
+{
+ "title": "Autumn",
+ "group": "season",
+ "order": 31,
+ "scene": "autumn",
+ "accent": "#ff9440",
+ "lines": {
+  "deployed": [
+   {"say": "It has landed. Softly, like a leaf.", "voice": "butler", "sound": "jazz"}
+  ],
+  "failed": [
+   {"say": "The leaves fall. So did the build.", "voice": "butler", "sound": "wind"}
+  ],
+  "needs": [
+   {"say": "Put down your warm cup, please. I need you.", "voice": "butler", "sound": "wind"}
+  ],
+  "done": [
+   {"say": "Finished. Time for a blanket and a book.", "voice": "butler", "sound": "jazz"}
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "title": "Monsoon",
+ "group": "season",
+ "order": 30,
+ "scene": "monsoon",
+ "accent": "#8cc4ff",
+ "lines": {
+  "deployed": [
+   {"say": "It is raining releases, boss!", "voice": "boss", "sound": "rain"}
+  ],
+  "tests": [
+   {"say": "Everything is wet, but the tests are dry.", "voice": "boss", "sound": "rain"}
+  ],
+  "failed": [
+   {"say": "Boss, there is water in the build.", "voice": "boss", "sound": "thunder"}
+  ],
+  "needs": [
+   {"say": "Boss, the tea gets cold. Come quickly.", "voice": "boss", "sound": "rain"}
+  ],
+  "done": [
+   {"say": "Done, boss. Now tea and pakora.", "voice": "boss", "sound": "rain"}
+  ]
+ }
+}

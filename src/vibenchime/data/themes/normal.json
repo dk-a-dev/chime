@@ -1,0 +1,9 @@
+{
+ "title": "Only sounds",
+ "group": "day",
+ "order": 0,
+ "scene": "normal",
+ "accent": "#8fb0ff",
+ "silent": true,
+ "lines": {}
+}

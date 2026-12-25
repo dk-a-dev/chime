@@ -1,0 +1,33 @@
+{
+ "title": "Bollywood",
+ "group": "pack",
+ "order": 24,
+ "scene": "bollywood",
+ "accent": "#ff6fa0",
+ "lines": {
+  "deployed": [
+   {"say": "The hero has arrived! In production!", "voice": "boss", "sound": "hero"}
+  ],
+  "built": [
+   {"say": "Picture is not over yet, my friend. But the build is.", "voice": "boss", "sound": "shehnai"}
+  ],
+  "tests": [
+   {"say": "All tests dance on the train!", "voice": "boss", "sound": "shehnai"}
+  ],
+  "merged": [
+   {"say": "Go, branch, go. Live your life in main.", "voice": "babe", "sound": "sitar"}
+  ],
+  "failed": [
+   {"say": "The villain is happy. The build is not.", "voice": "boss", "sound": "organ"}
+  ],
+  "broken": [
+   {"say": "How many people pushed to main?", "voice": "boss", "sound": "organ"}
+  ],
+  "needs": [
+   {"say": "Boss! Without you, this film has no hero!", "voice": "boss", "sound": "sitar"}
+  ],
+  "done": [
+   {"say": "The end. Now please clap.", "voice": "boss", "sound": "shehnai"}
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "title": "Eid",
+ "group": "festival",
+ "order": 8,
+ "scene": "eid",
+ "accent": "#7fe3d0",
+ "lines": {
+  "deployed": [
+   {"say": "The moon is up, and so is the release.", "voice": "butler", "sound": "tada"}
+  ],
+  "done": [
+   {"say": "Done, boss. Biryani time.", "voice": "boss", "sound": "applause"}
+  ],
+  "failed": [
+   {"say": "Sadly, sir, this one needs more salt.", "voice": "butler", "sound": "womp"}
+  ],
+  "needs": [
+   {"say": "Boss, the guests are waiting for you.", "voice": "boss", "sound": "dholak"}
+  ]
+ }
+}

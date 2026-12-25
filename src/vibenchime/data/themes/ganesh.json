@@ -1,0 +1,21 @@
+{
+ "title": "Ganesh",
+ "group": "festival",
+ "order": 13,
+ "scene": "ganesh",
+ "accent": "#ffb347",
+ "lines": {
+  "deployed": [
+   {"say": "All obstacles are gone! It is live!", "voice": "hype", "sound": "dhol"}
+  ],
+  "done": [
+   {"say": "Done, boss. One modak for you, five for me.", "voice": "boss", "sound": "tabla"}
+  ],
+  "failed": [
+   {"say": "One obstacle is still here.", "voice": "deep", "sound": "womp"}
+  ],
+  "needs": [
+   {"say": "Boss, the procession stopped. It waits for you.", "voice": "boss", "sound": "dholak"}
+  ]
+ }
+}

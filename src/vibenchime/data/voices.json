@@ -1,0 +1,15 @@
+{
+ "santa": "am_santa",
+ "elf": "am_puck+chipmunk",
+ "demon": "am_onyx+demon",
+ "robot": "am_onyx+robot",
+ "butler": "bm_george",
+ "radio": "bm_george+radio",
+ "boss": "hm_omega",
+ "hype": "am_puck",
+ "deep": "am_onyx",
+ "babe": "af_nicole",
+ "hunk": "am_michael",
+ "commentator": "am_fenrir",
+ "gamer": "am_puck+robot"
+}

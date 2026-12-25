@@ -1,0 +1,21 @@
+{
+ "title": "Festival of lamps",
+ "group": "festival",
+ "order": 19,
+ "scene": "lamps",
+ "accent": "#ffb0ce",
+ "lines": {
+  "deployed": [
+   {"say": "One more light on the river. It is live.", "voice": "butler", "sound": "tada"}
+  ],
+  "done": [
+   {"say": "All is calm. All is done.", "voice": "butler", "sound": "applause"}
+  ],
+  "failed": [
+   {"say": "One lamp went out, sir.", "voice": "butler", "sound": "womp"}
+  ],
+  "needs": [
+   {"say": "The river waits. And it waits for you.", "voice": "butler", "sound": "dholak"}
+  ]
+ }
+}

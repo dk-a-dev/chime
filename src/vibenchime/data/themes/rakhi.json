@@ -1,0 +1,21 @@
+{
+ "title": "Rakhi",
+ "group": "festival",
+ "order": 11,
+ "scene": "rakhi",
+ "accent": "#ffc93c",
+ "lines": {
+  "deployed": [
+   {"say": "It is live! Now where is my gift?", "voice": "elf", "sound": "tada"}
+  ],
+  "done": [
+   {"say": "Done, brother! You owe me chocolate!", "voice": "elf", "sound": "dholak"}
+  ],
+  "failed": [
+   {"say": "I am telling mom that you broke it!", "voice": "elf", "sound": "womp"}
+  ],
+  "needs": [
+   {"say": "Hello! Your sister is calling! Pick up!", "voice": "elf", "sound": "dhol"}
+  ]
+ }
+}

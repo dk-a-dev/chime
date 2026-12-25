@@ -1,0 +1,58 @@
+{
+ "title": "Freaky 18+",
+ "group": "adult",
+ "order": 20,
+ "scene": "freaky",
+ "accent": "#ff5fd2",
+ "adult": true,
+ "lines": {
+  "deployed": [
+   {"say": "Oh, babe. It went live. Nice and slow.", "voice": "babe", "sound": "sax"},
+   {"say": "Everybody can see it now, babe. And they like it.", "voice": "deep", "sound": "wolf_whistle"}
+  ],
+  "built": [
+   {"say": "That build was so smooth. I need a minute, babe.", "voice": "babe", "sound": "jazz"},
+   {"say": "It is up, babe. And it stays up.", "voice": "deep", "sound": "sax"}
+  ],
+  "tests": [
+   {"say": "All green, babe. You looked so good doing it.", "voice": "babe", "sound": "kiss"},
+   {"say": "No protection needed! Just kidding! All tests pass!", "voice": "elf", "sound": "tada"}
+  ],
+  "pr": [
+   {"say": "Somebody is looking at your diff, babe. Very slowly.", "voice": "babe", "sound": "sax"},
+   {"say": "You showed them everything. It is a large one.", "voice": "butler", "sound": "jazz"}
+  ],
+  "merged": [
+   {"say": "Two branches. One main. No regrets, babe.", "voice": "babe", "sound": "sax"},
+   {"say": "They came together at last.", "voice": "deep", "sound": "sax"}
+  ],
+  "review": [
+   {"say": "They left comments, babe. Somebody wants more.", "voice": "babe", "sound": "wolf_whistle"},
+   {"say": "Ooooh! They touched your code!", "voice": "elf", "sound": "tada"}
+  ],
+  "failed": [
+   {"say": "It is okay, babe. It happens to everyone.", "voice": "babe", "sound": "womp"},
+   {"say": "It finished too early. Again.", "voice": "butler", "sound": "scratch"}
+  ],
+  "broken": [
+   {"say": "Main is down. Put your shirt on, babe. We have work.", "voice": "deep", "sound": "scratch"},
+   {"say": "Who pushed without protection?", "voice": "butler", "sound": "womp"}
+  ],
+  "needs": [
+   {"say": "Hey, babe. Yes, you. Come here. I need you.", "voice": "babe", "sound": "kiss"},
+   {"say": "Do not leave me on read, babe.", "voice": "deep", "sound": "sax"}
+  ],
+  "money": [
+   {"say": "You want it, babe? You pay for it.", "voice": "babe", "sound": "cash"},
+   {"say": "Dinner first. Then the invoice.", "voice": "butler", "sound": "jazz"}
+  ],
+  "login": [
+   {"say": "I do not know you like that, babe. Password first.", "voice": "babe", "sound": "scratch"},
+   {"say": "Buy me a drink before you come in.", "voice": "deep", "sound": "wolf_whistle"}
+  ],
+  "done": [
+   {"say": "Done. Was it good for you too, babe?", "voice": "babe", "sound": "kiss"},
+   {"say": "I am finished, babe. I need some water.", "voice": "deep", "sound": "sax"}
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "title": "Onam",
+ "group": "festival",
+ "order": 14,
+ "scene": "onam",
+ "accent": "#ffd36e",
+ "lines": {
+  "deployed": [
+   {"say": "The boat has crossed the line! It is live!", "voice": "hype", "sound": "tabla"}
+  ],
+  "done": [
+   {"say": "Done, boss. The banana leaf is ready.", "voice": "boss", "sound": "dholak"}
+  ],
+  "failed": [
+   {"say": "The boat has turned over.", "voice": "deep", "sound": "womp"}
+  ],
+  "needs": [
+   {"say": "Row, boss, row! We wait for you!", "voice": "hype", "sound": "dhol"}
+  ]
+ }
+}

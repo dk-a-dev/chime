@@ -1,0 +1,33 @@
+{
+ "title": "Arcade",
+ "group": "pack",
+ "order": 25,
+ "scene": "arcade",
+ "accent": "#ff6fd0",
+ "lines": {
+  "deployed": [
+   {"say": "Level complete! You are live!", "voice": "elf", "sound": "level_up"}
+  ],
+  "built": [
+   {"say": "Build up! Plus one life!", "voice": "elf", "sound": "coin"}
+  ],
+  "tests": [
+   {"say": "Coins! Coins! All the coins!", "voice": "elf", "sound": "coin"}
+  ],
+  "merged": [
+   {"say": "Player two joined main.", "voice": "gamer", "sound": "level_up"}
+  ],
+  "failed": [
+   {"say": "Game over. Insert one more commit.", "voice": "gamer", "sound": "game_over"}
+  ],
+  "broken": [
+   {"say": "Main exploded. Press start.", "voice": "gamer", "sound": "explosion_8bit"}
+  ],
+  "needs": [
+   {"say": "Player one. Press any key.", "voice": "gamer", "sound": "alarm"}
+  ],
+  "done": [
+   {"say": "You win. Not one scratch.", "voice": "deep", "sound": "hammer"}
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "title": "Dussehra",
+ "group": "festival",
+ "order": 16,
+ "scene": "dussehra",
+ "accent": "#ffb03b",
+ "lines": {
+  "deployed": [
+   {"say": "The evil bug has burned. It is live!", "voice": "demon", "sound": "firework"}
+  ],
+  "done": [
+   {"say": "Good wins, sir. The work is done.", "voice": "butler", "sound": "tabla"}
+  ],
+  "failed": [
+   {"say": "I have ten heads. None of them wrote a test.", "voice": "demon", "sound": "evil_laugh"}
+  ],
+  "needs": [
+   {"say": "Bring me the hero. I mean you.", "voice": "demon", "sound": "thunder"}
+  ]
+ }
+}

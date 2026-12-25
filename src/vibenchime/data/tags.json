@@ -1,0 +1,14 @@
+[
+ {"name": "deployed", "key": "d", "word": "IT IS LIVE!", "say": "Deployment finished.", "mood": "good", "urgent": false},
+ {"name": "built", "key": "b", "word": "BUILT", "say": "Build passed.", "mood": "good", "urgent": false},
+ {"name": "tests", "key": "t", "word": "TESTS PASS", "say": "Tests passed.", "mood": "good", "urgent": false},
+ {"name": "pr", "key": "p", "word": "PR IS UP", "say": "Pull request is open.", "mood": "info", "urgent": false},
+ {"name": "merged", "key": "m", "word": "MERGED", "say": "Pull request merged.", "mood": "good", "urgent": false},
+ {"name": "review", "key": "r", "word": "COMMENTS!", "say": "New review comments.", "mood": "info", "urgent": false},
+ {"name": "failed", "key": "f", "word": "FAILED", "say": "Something failed.", "mood": "bad", "urgent": true},
+ {"name": "broken", "key": "x", "word": "MAIN BROKEN", "say": "The main branch is broken.", "mood": "bad", "urgent": true},
+ {"name": "needs", "key": "n", "word": "NEED YOU!", "say": "Your input is needed.", "mood": "ask", "urgent": true},
+ {"name": "money", "key": "c", "word": "MONEY!", "say": "Approval is needed.", "mood": "ask", "urgent": true},
+ {"name": "login", "key": "l", "word": "LOG IN!", "say": "A login expired.", "mood": "ask", "urgent": true},
+ {"name": "done", "key": "o", "word": "DONE", "say": "Long task finished.", "mood": "good", "urgent": false}
+]

@@ -1,0 +1,21 @@
+{
+ "title": "Diwali",
+ "group": "festival",
+ "order": 17,
+ "scene": "diwali",
+ "accent": "#ffc145",
+ "lines": {
+  "deployed": [
+   {"say": "Light the rockets! It is live!", "voice": "hype", "sound": "firework"}
+  ],
+  "done": [
+   {"say": "Done, boss. Diwali bonus, please.", "voice": "boss", "sound": "firework"}
+  ],
+  "failed": [
+   {"say": "Boss, this rocket did not start.", "voice": "boss", "sound": "womp"}
+  ],
+  "needs": [
+   {"say": "Boss! Leave the sweets! I need you!", "voice": "elf", "sound": "dholak"}
+  ]
+ }
+}

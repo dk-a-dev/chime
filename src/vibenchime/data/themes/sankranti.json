@@ -1,0 +1,21 @@
+{
+ "title": "Sankranti",
+ "group": "festival",
+ "order": 5,
+ "scene": "sankranti",
+ "accent": "#ffd23f",
+ "lines": {
+  "deployed": [
+   {"say": "Kai po che! It flies!", "voice": "hype", "sound": "dhol"}
+  ],
+  "done": [
+   {"say": "Done, boss. Now give me the kite.", "voice": "boss", "sound": "dholak"}
+  ],
+  "failed": [
+   {"say": "Boss, somebody cut our string.", "voice": "boss", "sound": "womp"}
+  ],
+  "needs": [
+   {"say": "Boss! Hold the string! I need you!", "voice": "elf", "sound": "dhol"}
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "title": "Halloween",
+ "group": "festival",
+ "order": 3,
+ "scene": "halloween",
+ "accent": "#ff9a3c",
+ "lines": {
+  "deployed": [
+   {"say": "It is alive! Aliiive!", "voice": "demon", "sound": "thunder"},
+   {"say": "Trick or treat! It is live!", "voice": "elf", "sound": "meow"}
+  ],
+  "built": [
+   {"say": "The monster is assembled.", "voice": "demon", "sound": "organ"},
+   {"say": "The potion is ready, sir.", "voice": "butler", "sound": "evil_laugh"}
+  ],
+  "tests": [
+   {"say": "No ghosts in this code! I checked under the bed!", "voice": "elf", "sound": "meow"},
+   {"say": "The house is not haunted. All tests agree.", "voice": "butler", "sound": "wolf"}
+  ],
+  "pr": [
+   {"say": "Fresh blood. Please review.", "voice": "demon", "sound": "organ"},
+   {"say": "Knock knock! Candy or comments!", "voice": "elf", "sound": "evil_laugh"}
+  ],
+  "merged": [
+   {"say": "Its soul now belongs to main.", "voice": "demon", "sound": "evil_laugh"},
+   {"say": "Buried in main, sir. Rest in peace.", "voice": "butler", "sound": "thunder"}
+  ],
+  "review": [
+   {"say": "The spirits have left comments.", "voice": "demon", "sound": "wolf"},
+   {"say": "Boo! Somebody read your code!", "voice": "elf", "sound": "knock"}
+  ],
+  "failed": [
+   {"say": "Something died in the logs.", "voice": "demon", "sound": "evil_laugh"},
+   {"say": "Eek! A zombie bug!", "voice": "elf", "sound": "wolf"}
+  ],
+  "broken": [
+   {"say": "Main has risen from the grave. It is angry.", "voice": "demon", "sound": "thunder"},
+   {"say": "Do not go into main. I repeat. Do not go into main.", "voice": "radio", "sound": "organ"}
+  ],
+  "needs": [
+   {"say": "I can see you. Come to the keyboard.", "voice": "demon", "sound": "wolf"},
+   {"say": "Boss! There is a ghost in here!", "voice": "elf", "sound": "evil_laugh"}
+  ],
+  "money": [
+   {"say": "Your wallet is about to scream.", "voice": "demon", "sound": "cash"},
+   {"say": "A sacrifice is required, sir. In dollars.", "voice": "butler", "sound": "cash"}
+  ],
+  "login": [
+   {"say": "You are not the chosen one. Log in.", "voice": "demon", "sound": "evil_laugh"},
+   {"say": "No costume accepted. Identify yourself.", "voice": "robot", "sound": "organ"}
+  ],
+  "done": [
+   {"say": "The ritual is complete.", "voice": "demon", "sound": "evil_laugh"},
+   {"say": "All done! Where is my candy?", "voice": "elf", "sound": "meow"}
+  ]
+ }
+}

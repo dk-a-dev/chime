@@ -1,0 +1,34 @@
+{
+ "title": "Heroes",
+ "group": "pack",
+ "order": 21,
+ "scene": "heroes",
+ "accent": "#7fb6ff",
+ "lines": {
+  "deployed": [
+   {"say": "Heroes, together! Release!", "voice": "deep", "sound": "hero"},
+   {"say": "The team is here. The bug is not.", "voice": "hype", "sound": "hero"}
+  ],
+  "built": [
+   {"say": "The suit is ready. All systems are green.", "voice": "radio", "sound": "suit_up"}
+  ],
+  "tests": [
+   {"say": "Every test hit its target.", "voice": "radio", "sound": "laser"}
+  ],
+  "merged": [
+   {"say": "One branch. One team. One main.", "voice": "hunk", "sound": "hero"}
+  ],
+  "failed": [
+   {"say": "Big rock is angry. Big rock broke the build.", "voice": "demon", "sound": "boom"}
+  ],
+  "broken": [
+   {"say": "Who broke main? Big rock wants to talk.", "voice": "demon", "sound": "boom"}
+  ],
+  "needs": [
+   {"say": "Sir, the team needs you. Suit up.", "voice": "radio", "sound": "suit_up"}
+  ],
+  "done": [
+   {"say": "The day is saved. Lunch is on you.", "voice": "hunk", "sound": "hero"}
+  ]
+ }
+}

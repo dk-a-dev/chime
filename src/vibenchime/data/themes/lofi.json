@@ -1,0 +1,31 @@
+{
+ "title": "Lo-fi night",
+ "group": "pack",
+ "order": 27,
+ "scene": "lofi",
+ "accent": "#ffb08a",
+ "lines": {
+  "deployed": [
+   {"say": "It is live. Breathe in. Breathe out.", "voice": "babe", "sound": "lofi"}
+  ],
+  "built": [
+   {"say": "The build is done. So is the rain.", "voice": "babe", "sound": "lofi"}
+  ],
+  "tests": [
+   {"say": "All green, like your little plant.", "voice": "babe", "sound": "purr"}
+  ],
+  "failed": [
+   {"say": "It failed. That is okay. Have some tea.", "voice": "babe", "sound": "meow"}
+  ],
+  "broken": [
+   {"say": "Main is broken. The cat did it.", "voice": "babe", "sound": "meow"}
+  ],
+  "needs": [
+   {"say": "Hey. No hurry. But I need you.", "voice": "babe", "sound": "meow"}
+  ],
+  "done": [
+   {"say": "Done. Pet the cat and go to bed.", "voice": "babe", "sound": "purr"},
+   {"say": "All done. Just a chill guy with a green build.", "voice": "hunk", "sound": "lofi"}
+  ]
+ }
+}

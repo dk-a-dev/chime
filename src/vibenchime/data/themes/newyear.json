@@ -1,0 +1,35 @@
+{
+ "title": "New Year",
+ "group": "festival",
+ "order": 4,
+ "scene": "newyear",
+ "accent": "#ffd166",
+ "lines": {
+  "deployed": [
+   {"say": "New year, new version, baby!", "voice": "hype", "sound": "firework"},
+   {"say": "Three, two, one, live!", "voice": "elf", "sound": "firework"}
+  ],
+  "built": [
+   {"say": "First build of the year, fresh and shiny.", "voice": "hype", "sound": "party_horn"}
+  ],
+  "tests": [
+   {"say": "A clean start, sir. All tests pass.", "voice": "butler", "sound": "party_horn"}
+  ],
+  "merged": [
+   {"say": "Out with the old. In with the merge.", "voice": "hype", "sound": "firework"}
+  ],
+  "failed": [
+   {"say": "New year. Same bug.", "voice": "deep", "sound": "womp"},
+   {"say": "Boss, new year, but old habits.", "voice": "boss", "sound": "scratch"}
+  ],
+  "broken": [
+   {"say": "Main partied too hard.", "voice": "deep", "sound": "party_horn"}
+  ],
+  "needs": [
+   {"say": "Boss! Stop dancing! I need you!", "voice": "elf", "sound": "party_horn"}
+  ],
+  "done": [
+   {"say": "Done. Now we party.", "voice": "hype", "sound": "firework"}
+  ]
+ }
+}

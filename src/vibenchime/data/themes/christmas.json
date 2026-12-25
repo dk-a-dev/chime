@@ -1,0 +1,59 @@
+{
+ "title": "Christmas",
+ "group": "festival",
+ "order": 2,
+ "scene": "christmas",
+ "accent": "#ff6b62",
+ "lines": {
+  "deployed": [
+   {"say": "Ho ho ho! Your package was delivered.", "voice": "santa", "sound": "jingle"},
+   {"say": "The elves have shipped it!", "voice": "elf", "sound": "jingle"},
+   {"say": "Down the chimney, and into production!", "voice": "santa", "sound": "sleigh_bells"}
+  ],
+  "built": [
+   {"say": "The elves finished your build!", "voice": "elf", "sound": "jingle"},
+   {"say": "Ho ho ho! Freshly built, no batteries needed.", "voice": "santa", "sound": "jingle"}
+  ],
+  "tests": [
+   {"say": "You are on the nice list.", "voice": "santa", "sound": "sleigh_bells"},
+   {"say": "All green, like a Christmas tree!", "voice": "elf", "sound": "sleigh_bells"}
+  ],
+  "pr": [
+   {"say": "A gift under the tree. Please review.", "voice": "santa", "sound": "sleigh_bells"},
+   {"say": "Unwrap me! Unwrap me!", "voice": "elf", "sound": "quack"}
+  ],
+  "merged": [
+   {"say": "Wrapped, with a bow on top.", "voice": "santa", "sound": "sleigh_bells"},
+   {"say": "Merry merge-mas, sir.", "voice": "butler", "sound": "jingle"}
+  ],
+  "review": [
+   {"say": "Santa checked it twice. He has notes.", "voice": "santa", "sound": "sleigh_bells"},
+   {"say": "Santa read your code. Ooooh.", "voice": "elf", "sound": "meow"}
+  ],
+  "failed": [
+   {"say": "You got coal.", "voice": "santa", "sound": "womp"},
+   {"say": "The goat ate your build.", "voice": "demon", "sound": "womp"},
+   {"say": "Oh no. The reindeer did that.", "voice": "santa", "sound": "boing"}
+  ],
+  "broken": [
+   {"say": "The reindeer has a red nose. Main is red too.", "voice": "santa", "sound": "boom"},
+   {"say": "The sleigh is on fire!", "voice": "elf", "sound": "alarm"}
+  ],
+  "needs": [
+   {"say": "Ho ho... help! I am stuck in the chimney.", "voice": "santa", "sound": "sleigh_bells"},
+   {"say": "Boss! Boss! The elves are on strike!", "voice": "elf", "sound": "car_horn"}
+  ],
+  "money": [
+   {"say": "Santa needs your credit card.", "voice": "santa", "sound": "cash"},
+   {"say": "Elves do not work for free, boss!", "voice": "elf", "sound": "cash"}
+  ],
+  "login": [
+   {"say": "The North Pole locked you out.", "voice": "santa", "sound": "buzzer"},
+   {"say": "Elf identification required.", "voice": "robot", "sound": "womp"}
+  ],
+  "done": [
+   {"say": "The sleigh has landed.", "voice": "santa", "sound": "sleigh_bells"},
+   {"say": "Toys are ready! Toys are ready!", "voice": "elf", "sound": "jingle"}
+  ]
+ }
+}

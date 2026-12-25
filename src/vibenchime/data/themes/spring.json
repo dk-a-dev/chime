@@ -1,0 +1,21 @@
+{
+ "title": "Spring",
+ "group": "season",
+ "order": 28,
+ "scene": "spring",
+ "accent": "#ff9fc8",
+ "lines": {
+  "deployed": [
+   {"say": "It is live, and the flowers are out!", "voice": "elf", "sound": "birds"}
+  ],
+  "failed": [
+   {"say": "Boing! The build jumped away!", "voice": "elf", "sound": "boing"}
+  ],
+  "needs": [
+   {"say": "Wake up! It is spring! I need you!", "voice": "elf", "sound": "birds"}
+  ],
+  "done": [
+   {"say": "Done. Go outside. Touch the grass.", "voice": "babe", "sound": "birds"}
+  ]
+ }
+}

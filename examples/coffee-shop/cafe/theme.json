@@ -1,0 +1,13 @@
+{
+ "title": "Coffee shop",
+ "group": "pack",
+ "scene": "lofi",
+ "accent": "#e8b27d",
+ "sky": ["#1c1020", "#6b3a2e"],
+ "lines": {
+  "deployed": [{"say": "One hot release, to go!", "voice": "hype", "sound": "tada"}],
+  "failed": [{"say": "Somebody dropped the cup.", "voice": "butler", "sound": "crash"}],
+  "coffee": [{"say": "Double espresso for the boss!", "voice": "boss", "sound": "bell"}],
+  "done": [{"say": "Finished. Leave a tip.", "voice": "babe", "sound": "cash"}]
+ }
+}

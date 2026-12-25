@@ -1,0 +1,21 @@
+{
+ "title": "Navratri",
+ "group": "festival",
+ "order": 15,
+ "scene": "navratri",
+ "accent": "#ff78c8",
+ "lines": {
+  "deployed": [
+   {"say": "Nine nights, one release! It is live!", "voice": "hype", "sound": "dhol"}
+  ],
+  "done": [
+   {"say": "Done! My feet hurt!", "voice": "elf", "sound": "dholak"}
+  ],
+  "failed": [
+   {"say": "Somebody hit the server with a stick.", "voice": "deep", "sound": "womp"}
+  ],
+  "needs": [
+   {"say": "Boss! You are out of the circle! Come back!", "voice": "elf", "sound": "tabla"}
+  ]
+ }
+}

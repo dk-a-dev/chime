@@ -1,0 +1,21 @@
+{
+ "title": "Janmashtami",
+ "group": "festival",
+ "order": 12,
+ "scene": "janmashtami",
+ "accent": "#8fb4ff",
+ "lines": {
+  "deployed": [
+   {"say": "The pot is broken! It is live!", "voice": "hype", "sound": "tabla"}
+  ],
+  "done": [
+   {"say": "Done, boss. Who ate the butter?", "voice": "boss", "sound": "dholak"}
+  ],
+  "failed": [
+   {"say": "The human pyramid has fallen.", "voice": "deep", "sound": "womp"}
+  ],
+  "needs": [
+   {"say": "We need one more person on the pyramid!", "voice": "hype", "sound": "dhol"}
+  ]
+ }
+}

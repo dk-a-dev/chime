@@ -1,0 +1,4 @@
+[
+ {"name": "coffee", "word": "COFFEE!", "say": "The coffee is ready.", "mood": "info", "sounds": ["cup"]},
+ {"name": "standup", "word": "STANDUP", "say": "The standup starts now.", "mood": "ask", "urgent": true}
+]

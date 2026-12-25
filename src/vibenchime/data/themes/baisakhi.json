@@ -1,0 +1,21 @@
+{
+ "title": "Baisakhi",
+ "group": "festival",
+ "order": 9,
+ "scene": "baisakhi",
+ "accent": "#ffc857",
+ "lines": {
+  "deployed": [
+   {"say": "Balle balle! The harvest is live!", "voice": "hype", "sound": "dhol"}
+  ],
+  "done": [
+   {"say": "Done. The field is clean, boss.", "voice": "boss", "sound": "tabla"}
+  ],
+  "failed": [
+   {"say": "The crop failed. So did the build.", "voice": "deep", "sound": "womp"}
+  ],
+  "needs": [
+   {"say": "Oye! We need you on the dance floor!", "voice": "hype", "sound": "dhol"}
+  ]
+ }
+}

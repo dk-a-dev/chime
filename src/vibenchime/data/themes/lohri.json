@@ -1,0 +1,21 @@
+{
+ "title": "Lohri",
+ "group": "festival",
+ "order": 6,
+ "scene": "lohri",
+ "accent": "#ff9447",
+ "lines": {
+  "deployed": [
+   {"say": "The fire is lit, and so is production!", "voice": "hype", "sound": "dhol"}
+  ],
+  "done": [
+   {"say": "Done. Pass the peanuts.", "voice": "boss", "sound": "dholak"}
+  ],
+  "failed": [
+   {"say": "That one went into the fire.", "voice": "deep", "sound": "womp"}
+  ],
+  "needs": [
+   {"say": "Boss, come closer. The fire and I need you.", "voice": "boss", "sound": "dhol"}
+  ]
+ }
+}

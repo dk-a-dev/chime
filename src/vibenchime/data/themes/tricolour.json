@@ -1,0 +1,21 @@
+{
+ "title": "Jai Hind",
+ "group": "festival",
+ "order": 10,
+ "scene": "tricolour",
+ "accent": "#ffb057",
+ "lines": {
+  "deployed": [
+   {"say": "Attention! The release is live.", "voice": "butler", "sound": "applause"}
+  ],
+  "done": [
+   {"say": "Mission complete. At ease.", "voice": "butler", "sound": "tada"}
+  ],
+  "failed": [
+   {"say": "We have lost this round, soldier.", "voice": "deep", "sound": "womp"}
+  ],
+  "needs": [
+   {"say": "The unit is waiting for your order.", "voice": "butler", "sound": "dholak"}
+  ]
+ }
+}

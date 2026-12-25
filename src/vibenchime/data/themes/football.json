@@ -1,0 +1,41 @@
+{
+ "title": "Football",
+ "group": "sport",
+ "order": 23,
+ "scene": "football",
+ "accent": "#ff6a78",
+ "lines": {
+  "deployed": [
+   {"say": "Goal! Goal! Goal! Straight into production!", "voice": "hype", "sound": "goal"},
+   {"say": "He shoots! He ships! It is live!", "voice": "hype", "sound": "goal"}
+  ],
+  "built": [
+   {"say": "What a first touch. The build is good.", "voice": "butler", "sound": "stadium"}
+  ],
+  "tests": [
+   {"say": "A clean sheet. Nothing got past the tests.", "voice": "butler", "sound": "fanfare"}
+  ],
+  "merged": [
+   {"say": "A perfect pass into main!", "voice": "hype", "sound": "stadium"}
+  ],
+  "review": [
+   {"say": "The referee goes to the screen. He looks at your code.", "voice": "butler", "sound": "whistle"}
+  ],
+  "failed": [
+   {"say": "It hits the post! So close, and so red.", "voice": "butler", "sound": "post"},
+   {"say": "An open goal, and he misses!", "voice": "hype", "sound": "post"}
+  ],
+  "broken": [
+   {"say": "Own goal. In main. In the last minute.", "voice": "butler", "sound": "whistle"}
+  ],
+  "needs": [
+   {"say": "Coach! Get off the bench! We need you!", "voice": "hype", "sound": "party_horn"}
+  ],
+  "money": [
+   {"say": "This transfer costs a lot of money.", "voice": "butler", "sound": "cash"}
+  ],
+  "done": [
+   {"say": "Full time! Three points!", "voice": "hype", "sound": "goal"}
+  ]
+ }
+}

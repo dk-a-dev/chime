@@ -1,0 +1,35 @@
+{
+ "title": "Cricket",
+ "group": "sport",
+ "order": 22,
+ "scene": "cricket",
+ "accent": "#ffd65c",
+ "lines": {
+  "deployed": [
+   {"say": "What a shot! It goes into production for six!", "voice": "boss", "sound": "stadium"},
+   {"say": "He finishes it in style! It is live!", "voice": "boss", "sound": "stadium"}
+  ],
+  "built": [
+   {"say": "Straight from the middle of the bat!", "voice": "boss", "sound": "bat"}
+  ],
+  "tests": [
+   {"say": "Not out! Not one test is out!", "voice": "boss", "sound": "alarm"}
+  ],
+  "review": [
+   {"say": "The third umpire looks at your code.", "voice": "boss", "sound": "crickets"}
+  ],
+  "failed": [
+   {"say": "Clean bowled! The middle stump is gone!", "voice": "boss", "sound": "stumps"},
+   {"say": "No ball! Run that build again!", "voice": "boss", "sound": "whistle"}
+  ],
+  "broken": [
+   {"say": "The whole team is out for zero, boss.", "voice": "boss", "sound": "womp"}
+  ],
+  "needs": [
+   {"say": "Captain! We need a review! Quick!", "voice": "boss", "sound": "alarm"}
+  ],
+  "done": [
+   {"say": "That is the match! Bring the cup!", "voice": "boss", "sound": "stadium"}
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "title": "Gurpurab",
+ "group": "festival",
+ "order": 18,
+ "scene": "gurpurab",
+ "accent": "#f6c453",
+ "lines": {
+  "deployed": [
+   {"say": "The lamps are lit. It is live.", "voice": "butler", "sound": "tada"}
+  ],
+  "done": [
+   {"say": "Done, boss. Hot tea for everybody.", "voice": "boss", "sound": "dholak"}
+  ],
+  "failed": [
+   {"say": "Not today, sir. We try again.", "voice": "butler", "sound": "womp"}
+  ],
+  "needs": [
+   {"say": "Boss, there is a seat for you. Please come.", "voice": "boss", "sound": "dhol"}
+  ]
+ }
+}

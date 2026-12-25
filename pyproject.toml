@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "vibe-n-chime"
+version = "0.1.0"
+description = "vibe n chime: funny sounds and live terminal scenes for your coding agents and long commands"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "src/vibenchime/data/sounds/LICENSE"]
+authors = [{ name = "dk-a-dev" }]
+requires-python = ">=3.10"
+keywords = ["cli", "notifications", "sound", "terminal", "tui", "claude-code", "agents"]
+classifiers = ["Environment :: Console", "Operating System :: MacOS", "Operating System :: POSIX :: Linux"]
+dependencies = ["numpy>=1.26", "pillow>=10.1", "textual>=1.0"]
+
+[project.optional-dependencies]
+voice = ["kokoro-onnx>=0.4", "soundfile>=0.12"]
+
+[project.scripts]
+chime = "vibenchime.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/dk-a-dev/chime"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/vibenchime"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 160
+
+[tool.ruff.lint]
+select = ["E9", "F", "I", "B", "UP"]
+ignore = ["B905", "UP031"]

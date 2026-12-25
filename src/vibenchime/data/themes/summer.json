@@ -1,0 +1,21 @@
+{
+ "title": "Summer",
+ "group": "season",
+ "order": 29,
+ "scene": "summer",
+ "accent": "#ffd34d",
+ "lines": {
+  "deployed": [
+   {"say": "It is live! Everybody in the water!", "voice": "hype", "sound": "tabla"}
+  ],
+  "failed": [
+   {"say": "A seagull took your build.", "voice": "hype", "sound": "seagull"}
+  ],
+  "needs": [
+   {"say": "Boss! Leave the beach! I need you!", "voice": "hype", "sound": "seagull"}
+  ],
+  "done": [
+   {"say": "Done! Ice cream for everybody!", "voice": "hype", "sound": "ice_cream"}
+  ]
+ }
+}

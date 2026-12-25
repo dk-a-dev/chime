@@ -1,0 +1,21 @@
+{
+ "title": "Holi",
+ "group": "festival",
+ "order": 7,
+ "scene": "holi",
+ "accent": "#ff5fa2",
+ "lines": {
+  "deployed": [
+   {"say": "Bura na maano, it is live!", "voice": "hype", "sound": "dhol"}
+  ],
+  "done": [
+   {"say": "Done! Everybody is purple now!", "voice": "elf", "sound": "tabla"}
+  ],
+  "failed": [
+   {"say": "Boss, all the tests are red. It is not colour.", "voice": "boss", "sound": "womp"}
+  ],
+  "needs": [
+   {"say": "Boss! Balloon coming! Quick, answer me!", "voice": "elf", "sound": "dhol"}
+  ]
+ }
+}

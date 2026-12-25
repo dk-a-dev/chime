@@ -1,0 +1,88 @@
+{
+ "title": "Funny",
+ "group": "day",
+ "order": 1,
+ "scene": "funny",
+ "accent": "#ffe066",
+ "lines": {
+  "deployed": [
+   {"say": "Another one! It's live, baby!", "voice": "hype", "sound": "airhorn"},
+   {"say": "It has been released into the world.", "voice": "demon", "sound": "boom"},
+   {"say": "Boss, it is live. Full power.", "voice": "boss", "sound": "applause"},
+   {"say": "Mission complete. Respect!", "voice": "hype", "sound": "fanfare"},
+   {"say": "And the winner is, production!", "voice": "hype", "sound": "fanfare"},
+   {"say": "What a shot! It goes into production for six!", "voice": "boss", "sound": "stadium"}
+  ],
+  "built": [
+   {"say": "Green light. We good.", "voice": "commentator", "sound": "level_up"},
+   {"say": "It compiled! It actually compiled!", "voice": "elf", "sound": "tada"},
+   {"say": "Level up! The build grew up!", "voice": "elf", "sound": "level_up"},
+   {"say": "Your computer woke up. So did the build.", "voice": "butler", "sound": "chime"}
+  ],
+  "tests": [
+   {"say": "All tests. Zero tears.", "voice": "hunk", "sound": "tada"},
+   {"say": "Green, green, green, green, green!", "voice": "elf", "sound": "quack"},
+   {"say": "One coin for every test!", "voice": "elf", "sound": "coin"},
+   {"say": "Wow. You wrote tests?", "voice": "deep", "sound": "coin"}
+  ],
+  "pr": [
+   {"say": "Fresh P R, hot out the oven.", "voice": "hype", "sound": "quack"},
+   {"say": "Sir, your pull request is served.", "voice": "butler", "sound": "meow"},
+   {"say": "Your mission: review this before lunch.", "voice": "radio", "sound": "drumroll"},
+   {"say": "Ladies and gentlemen. A pull request!", "voice": "hype", "sound": "drumroll"}
+  ],
+  "merged": [
+   {"say": "Merged. And the linter wept.", "voice": "deep", "sound": "applause"},
+   {"say": "Breaking news. It has merged.", "voice": "radio", "sound": "airhorn"},
+   {"say": "Merged without reading it. What a film.", "voice": "butler", "sound": "drumroll"},
+   {"say": "It is in main. That is the joke.", "voice": "hype", "sound": "badum"}
+  ],
+  "review": [
+   {"say": "Knock knock. Somebody has opinions.", "voice": "butler", "sound": "meow"},
+   {"say": "Ooooh, you got comments!", "voice": "elf", "sound": "quack"},
+   {"say": "Somebody has seen your code.", "voice": "deep", "sound": "alarm"},
+   {"say": "The reviewer is happy. This never happens.", "voice": "boss", "sound": "organ"}
+  ],
+  "failed": [
+   {"say": "Bruh.", "voice": "deep", "sound": "womp"},
+   {"say": "It is dead. I watched it die.", "voice": "demon", "sound": "womp"},
+   {"say": "Boss, what is this behaviour?", "voice": "boss", "sound": "scratch"},
+   {"say": "Wasted. Like your afternoon.", "voice": "deep", "sound": "womp"},
+   {"say": "You lost a life! Try again!", "voice": "elf", "sound": "game_over"},
+   {"say": "Your feelings were not covered by tests.", "voice": "deep", "sound": "crash"},
+   {"say": "It worked on my machine. In two thousand and one.", "voice": "butler", "sound": "error"},
+   {"say": "The smallest violin in the world plays for your build.", "voice": "butler", "sound": "violin"}
+  ],
+  "broken": [
+   {"say": "Main is red. Nobody touch the aux.", "voice": "commentator", "sound": "alarm"},
+   {"say": "Mayday, mayday. Main is down.", "voice": "radio", "sound": "boom"},
+   {"say": "Main is down. The story continues.", "voice": "deep", "sound": "violin"},
+   {"say": "Open the door! Who pushed to main?", "voice": "radio", "sound": "alarm"},
+   {"say": "How many people pushed to main?", "voice": "boss", "sound": "organ"}
+  ],
+  "needs": [
+   {"say": "Ayo boss! Need you.", "voice": "hype", "sound": "car_horn"},
+   {"say": "Boss, please come. I am stuck.", "voice": "boss", "sound": "bell"},
+   {"say": "Hello? Hello? Anybody home?", "voice": "elf", "sound": "quack"},
+   {"say": "Hello? Boss? I hear only crickets.", "voice": "butler", "sound": "crickets"},
+   {"say": "Why are you running? Come back! I need you!", "voice": "hype", "sound": "car_horn"}
+  ],
+  "money": [
+   {"say": "Boss. This one costs money.", "voice": "deep", "sound": "cash"},
+   {"say": "Your wallet would like a word, sir.", "voice": "butler", "sound": "cash"},
+   {"say": "Say goodbye to your money, sir.", "voice": "butler", "sound": "cash"},
+   {"say": "You said that it would be cheap.", "voice": "deep", "sound": "jazz"}
+  ],
+  "login": [
+   {"say": "The cloud don't know you no more.", "voice": "commentator", "sound": "buzzer"},
+   {"say": "Who are you? Identify yourself.", "voice": "robot", "sound": "knock"},
+   {"say": "Connecting to the year nineteen ninety nine. Please log in.", "voice": "hype", "sound": "dialup"}
+  ],
+  "done": [
+   {"say": "We cooked. Come taste.", "voice": "hype", "sound": "fanfare"},
+   {"say": "It is finished.", "voice": "demon", "sound": "boing"},
+   {"say": "Finished. Not one scratch.", "voice": "deep", "sound": "hammer"},
+   {"say": "Done! Give me my coin!", "voice": "elf", "sound": "coin"}
+  ]
+ }
+}

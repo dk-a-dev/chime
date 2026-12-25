@@ -1,0 +1,21 @@
+{
+ "title": "Winter",
+ "group": "season",
+ "order": 32,
+ "scene": "winter",
+ "accent": "#8fe0ff",
+ "lines": {
+  "deployed": [
+   {"say": "It is live! Everybody, make a snow angel!", "voice": "hype", "sound": "sleigh_bells"}
+  ],
+  "failed": [
+   {"say": "The build is frozen. Bring a hammer.", "voice": "deep", "sound": "wind"}
+  ],
+  "needs": [
+   {"say": "Somebody is at the door. It is cold. Come.", "voice": "deep", "sound": "snow_steps"}
+  ],
+  "done": [
+   {"say": "Done. The fire is warm. Sit down.", "voice": "butler", "sound": "snow_steps"}
+  ]
+ }
+}

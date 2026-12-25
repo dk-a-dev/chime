@@ -1,0 +1,37 @@
+{
+ "title": "Space",
+ "group": "pack",
+ "order": 26,
+ "scene": "space",
+ "accent": "#ffb27a",
+ "lines": {
+  "deployed": [
+   {"say": "Three. Two. One. We have a release.", "voice": "radio", "sound": "rocket"},
+   {"say": "To production, and further!", "voice": "hype", "sound": "rocket"}
+  ],
+  "built": [
+   {"say": "All stages are ready for launch.", "voice": "radio", "sound": "space"}
+  ],
+  "tests": [
+   {"say": "All systems are green, commander.", "voice": "radio", "sound": "space"}
+  ],
+  "review": [
+   {"say": "The aliens read your code. They went home.", "voice": "elf", "sound": "ufo"}
+  ],
+  "failed": [
+   {"say": "Mission control. The build is the problem.", "voice": "radio", "sound": "rocket"}
+  ],
+  "broken": [
+   {"say": "Main fell into a black hole.", "voice": "deep", "sound": "space"}
+  ],
+  "needs": [
+   {"say": "Take me to your leader! That is you!", "voice": "elf", "sound": "ufo"}
+  ],
+  "money": [
+   {"say": "Your bill is now visible from space.", "voice": "radio", "sound": "cash"}
+  ],
+  "done": [
+   {"say": "Touchdown. Welcome back to Earth.", "voice": "radio", "sound": "space"}
+  ]
+ }
+}
