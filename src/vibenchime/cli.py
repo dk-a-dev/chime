@@ -49,7 +49,7 @@ AGENT = """1. A sound when a Claude Code session waits for you. Add this to ~/.c
 
 
 def die(text):
-    sys.exit(f"chime: {text}")
+    sys.exit(f"chime: {library.CONTROL.sub('?', text)}")  # the text can have names from a pack
 
 
 def option(args, name, default=None):

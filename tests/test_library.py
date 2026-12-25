@@ -89,7 +89,7 @@ def bad_pack(folder, theme='{"lines": {}}', name="nice"):
     return folder
 
 
-@pytest.mark.parametrize("theme", ["[]", "{", '{"scene": "os.system"}', '{"lines": {"done": [{"sound": "../../x"}]}}', '{"lines": {"done": ["x"]}}', '{"accent": "red"}', '{"title": "\\u001b]0;x"}', '{"order": "x"}', '{"lines": {"done": [{"say": "a\\nb"}]}}', '{"sky": ["red", "x"]}'])
+@pytest.mark.parametrize("theme", ["[]", "{", '{"scene": "os.system"}', '{"lines": {"done": [{"sound": "../../x"}]}}', '{"lines": {"done": ["x"]}}', '{"accent": "red"}', '{"title": "\\u001b]0;x"}', '{"order": "x"}', '{"lines": {"done": [{"say": "a\\nb"}]}}', '{"sky": ["red", "x"]}', '{"lines": {"\\u001b[2J": []}}'])
 def test_a_bad_pack_changes_nothing(home, tmp_path_factory, theme):
     source = bad_pack(tmp_path_factory.mktemp("bad"), theme)
     with pytest.raises(packs.PackError):
@@ -169,3 +169,11 @@ def test_code_in_the_current_folder_does_not_run(home, tmp_path_factory, monkeyp
             break
         time.sleep(0.05)
     assert "OFF" in (home / "out.txt").read_text() and not (project / "pwned").exists()
+
+
+def test_an_error_message_has_no_control_characters(tmp_path_factory):
+    source = bad_pack(tmp_path_factory.mktemp("escape"))
+    os.symlink("/etc/hosts", source / "nice/\x1b]0;x\x07.wav")
+    with pytest.raises(SystemExit) as error:
+        cli.pack(["add", str(source)])
+    assert "is a link" in str(error.value) and not library.CONTROL.search(str(error.value))

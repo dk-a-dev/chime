@@ -88,6 +88,8 @@ def check_theme(theme, scenes):
     if "accent" in theme and not COLOR.fullmatch(str(theme["accent"])):
         bad.append("'accent' must look like #ff8800")
     for tag, lines in theme.get("lines", {}).items():
+        if not NAME.fullmatch(tag):
+            bad.append(f"{tag!r} cannot be the name of a tag")
         for line in lines if isinstance(lines, list) else [None]:
             if not isinstance(line, dict) or not (line.get("say") or line.get("sound")):
                 bad.append(f"{tag}: a line needs 'say', 'sound' or both")

@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "vibe-n-chime"
-version = "0.1.1"
+version = "0.1.2"
 description = "vibe n chime: funny sounds and live terminal scenes for your coding agents and long commands"
 readme = "README.md"
 license = "MIT"
