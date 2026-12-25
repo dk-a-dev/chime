@@ -24,7 +24,9 @@ chime pack add https://github.com/you/my-pack        # a public git repository
 - It checks all files first. If one is wrong, nothing is installed, and you see the reason.
 - It never replaces a theme or a tag that is there. Delete `~/.config/chime/themes/NAME` to install a theme again.
 - If the key of a tag is not free, the tag gets another key.
+- It refuses links, control characters, folders in sound names, and packs that are too large.
 - It copies only theme files, tags and sound files (less than 10 MB each). It never runs anything from a pack.
+- `chime agent` does not repeat the text of a pack, because an agent could follow it as an instruction.
 - A pack can use a scene, but it cannot bring a new one, because a scene is code. Send new scenes as a pull request.
 
 ## Share it or sell it

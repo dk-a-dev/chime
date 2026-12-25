@@ -8,7 +8,10 @@ from . import config
 from .config import DATA, read_json, write_json
 
 NAME = re.compile(r"[a-z][a-z0-9_-]{0,23}")
+SOUND = re.compile(r"[\w-][\w.-]{0,80}")  # a plain name: no folder, no wildcard
+CONTROL = re.compile(r"[\x00-\x1f\x7f-\x9f\u2028-\u202e\u2066-\u2069]")  # could change the terminal of the reader
 AUDIO = (".wav", ".mp3", ".m4a", ".aac", ".aif", ".aiff", ".flac", ".ogg")
+COLOR = re.compile(r"#[0-9a-fA-F]{6}")
 MOODS = {"good": "#8ddb8c", "bad": "#ff7a70", "ask": "#ffc145", "info": "#8fb0ff"}  # the colour in the log
 MOOD_SOUND = {"good": "chime", "bad": "womp", "ask": "bell", "info": "knock"}
 SCREEN_KEYS = "azhgvwjkq"  # letters with another job on the screen
@@ -66,21 +69,34 @@ def themes(adult=True):
     return {n: {"title": n.capitalize(), "group": "mine", "scene": n, **found[n]} for n in names if adult or not found[n].get("adult")}
 
 
+def plain(text, longest=200):
+    return isinstance(text, str) and len(text) <= longest and not CONTROL.search(text)
+
+
+THEME_FIELDS = {"title": plain, "group": plain, "scene": plain, "accent": plain, "lines": lambda v: isinstance(v, dict),
+                "order": lambda v: type(v) is int, "silent": lambda v: type(v) is bool, "adult": lambda v: type(v) is bool,
+                "sky": lambda v: isinstance(v, list) and len(v) == 2 and all(plain(c) and COLOR.fullmatch(c) for c in v)}  # fmt: skip
+
+
 def check_theme(theme, scenes):
     """The problems of a theme file, as text for its author."""
-    bad = []
+    bad = [f"{k!r} is not a field, or its value is wrong" for k, v in theme.items() if k not in THEME_FIELDS or not THEME_FIELDS[k](v)] if isinstance(theme, dict) else []
     if not isinstance(theme, dict) or not isinstance(theme.get("lines", {}), dict):
         return ["the file must be an object with 'lines': {tag: [line, ...]}"]
     if "scene" in theme and theme["scene"] not in scenes:
         bad.append(f"no scene {theme['scene']!r}. Scenes: {', '.join(sorted(scenes))}")
-    if "accent" in theme and not re.fullmatch(r"#[0-9a-fA-F]{6}", str(theme["accent"])):
+    if "accent" in theme and not COLOR.fullmatch(str(theme["accent"])):
         bad.append("'accent' must look like #ff8800")
     for tag, lines in theme.get("lines", {}).items():
         for line in lines if isinstance(lines, list) else [None]:
             if not isinstance(line, dict) or not (line.get("say") or line.get("sound")):
                 bad.append(f"{tag}: a line needs 'say', 'sound' or both")
-            elif not re.fullmatch(r"[\w.-]*", str(line.get("sound", ""))):
+            elif not plain(line.get("say", "")):
+                bad.append(f"{tag}: 'say' must be one line of text, not longer than 200 characters")
+            elif "sound" in line and not SOUND.fullmatch(str(line["sound"])):
                 bad.append(f"{tag}: the sound {line['sound']!r} must be a plain name")
+            elif "voice" in line and not re.fullmatch(r"[a-z][\w-]*(\+[a-z]+)?", str(line["voice"])):
+                bad.append(f"{tag}: the voice {line['voice']!r} must be a name")
     return bad
 
 
@@ -129,6 +145,6 @@ def voices():
 def sound_file(name, theme=""):
     """The file of a sound. The theme's own folder wins, then the user's sounds, then the built-in ones."""
     for folder in (config.HOME / "themes" / theme / "sounds", config.HOME / "sounds", DATA / "sounds"):
-        for p in sorted(folder.glob(f"{name}.*")) if name else ():
+        for p in sorted(folder.glob(f"{name}.*")) if SOUND.fullmatch(name) else ():
             if p.suffix.lower() in AUDIO:
                 return p

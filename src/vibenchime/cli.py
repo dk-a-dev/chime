@@ -121,7 +121,8 @@ def show_list(args):
 def agent(args):
     print(AGENT)
     for name, t in library.tags().items():
-        print(f"  - `chime {name}`: {t['say']}")
+        # an agent follows this text, so the words of a stranger do not go into it
+        print(f"  - `chime {name}`: {'(from a pack: write here when to use it)' if t.get('pack') else t['say']}")
     print("\n  Only on a real change, not for each answer, and never two times for the same thing.")
 
 
@@ -147,7 +148,7 @@ def tag(args):
                 die(f"the key {change['key']!r} is not free. Free: {free_keys()}")
         elif not now:
             change["key"] = library.free_key(name)
-        library.change_tag(name, hidden=False, **change)
+        library.change_tag(name, hidden=False, **change, **({"pack": False} if "say" in change else {}))
         player.render_later()
         print(f"tag {name} is ready. Play it: chime {name}")
     elif action in ("hide", "show"):

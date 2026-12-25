@@ -105,6 +105,9 @@ def main():
         model = load() if jobs else None
         for i, job in enumerate(jobs, 1):
             line, speaker = job[:2]
+            if speaker.partition("+")[0] not in model.get_voices():
+                print(f"skip: no voice {speaker!r}")
+                continue
             if speaker.partition("+")[2] not in EFFECTS:
                 print(f"skip: no effect in {speaker!r}. Effects: {', '.join(filter(None, EFFECTS))}")
                 continue

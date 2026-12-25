@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parent / "data"  # what comes with chime
-HOME = Path(os.environ.get("CHIME_HOME", Path.home() / ".config/chime"))  # what belongs to the user
+HOME = Path(os.environ.get("CHIME_HOME", Path.home() / ".config/chime")).absolute()  # what belongs to the user
 CONFIG, LOG, LOCK, LAST = (HOME / name for name in ("config.json", "log.txt", "lock", "last.json"))
 
 DEFAULTS = {

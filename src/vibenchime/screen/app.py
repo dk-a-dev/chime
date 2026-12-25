@@ -1,6 +1,4 @@
 """The screen of chime: a live scene, one key for one action, and the tags that any program plays. Tab changes the layout."""
-import subprocess
-import sys
 import time
 from datetime import date
 
@@ -282,9 +280,7 @@ class Screen(App):
             self.play(next(iter(self.tags)), self.preview)
 
     def play(self, name, theme=None):
-        more = ["--theme", theme] if theme else []
-        command = [sys.executable, "-m", "vibenchime", "test", name, *more]
-        subprocess.Popen(command, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        player.start("vibenchime", "test", name, *(["--theme", theme] if theme else []))
 
     def on_unmount(self):
         player.render_later()  # once, for the voice that the user kept

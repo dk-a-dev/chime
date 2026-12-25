@@ -17,6 +17,8 @@ from pathlib import Path
 from . import config, library
 
 BIGGEST = 10_000_000  # bytes of one sound
+BIGGEST_TEXT = 1_000_000  # bytes of one JSON file
+BIGGEST_PACK, MOST_FILES = 200_000_000, 1000  # of a zip file, when it is open
 
 
 class PackError(Exception):
@@ -28,6 +30,9 @@ def install(source, scenes, allowed):
     with tempfile.TemporaryDirectory() as folder:
         root = fetch(source, Path(folder) / "pack")
         plan, label = [], re.sub(r"\.(git|zip)$", "", Path(source.rstrip("/")).name).lower()
+        for p in root.rglob("*"):
+            if p.is_symlink():
+                raise PackError(f"{p.name} is a link. A pack must have only real files")
         files = [root / "theme.json"] if (root / "theme.json").is_file() else sorted(root.glob("*/theme.json"))
         for file in files:
             name, theme = label if file.parent == root else file.parent.name, read(file)
@@ -65,7 +70,10 @@ def fetch(source, target):
     if not zipfile.is_zipfile(path):
         raise PackError(f"{source} is not a folder, a zip file or a git address")
     with zipfile.ZipFile(path) as z:
-        z.extractall(target)  # Python keeps all files inside the target folder
+        if len(z.infolist()) > MOST_FILES or sum(i.file_size for i in z.infolist()) > BIGGEST_PACK:
+            raise PackError("the zip file is too large")
+        useful = [i for i in z.infolist() if i.filename.lower().endswith((".json", *library.AUDIO))]
+        z.extractall(target, useful)  # Python keeps all files inside the target folder
     # a zip of a folder has only that folder inside
     inside = [p for p in target.iterdir() if p.name != "__MACOSX"]
     if len(inside) == 1 and inside[0].is_dir() and not (inside[0] / "theme.json").exists():
@@ -74,6 +82,8 @@ def fetch(source, target):
 
 
 def read(path):
+    if path.stat().st_size > BIGGEST_TEXT:
+        raise PackError(f"{path.name} is too large")
     try:
         return config.read_json(path, None)
     except SystemExit as error:
@@ -88,9 +98,12 @@ def check_tags(rows, allowed):
             raise PackError("tags.json must be a list of {name, word, say, mood, urgent, sounds}, with possible names")
         if row.get("mood", "good") not in library.MOODS:
             raise PackError(f"{row['name']}: moods are {', '.join(library.MOODS)}")
+        texts, sounds = [row.get(k, "") for k in ("key", "word", "say")], row.get("sounds", [])
+        if not all(map(library.plain, texts)) or not isinstance(sounds, list) or not all(isinstance(s, str) and library.SOUND.fullmatch(s) for s in sounds):
+            raise PackError(f"{row['name']}: use one line of text for each field, and plain names for the sounds")
         if row["name"] not in known:
             kinds = {"name": str, "key": str, "word": str, "say": str, "mood": str, "urgent": bool, "sounds": list}
-            out.append({k: row[k] for k, kind in kinds.items() if isinstance(row.get(k), kind)})
+            out.append({k: row[k] for k, kind in kinds.items() if isinstance(row.get(k), kind)} | {"pack": True})
     return out
 
 

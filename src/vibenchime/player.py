@@ -142,8 +142,15 @@ def stop():
         pass
 
 
+def start(module, *args, out=subprocess.DEVNULL, before=()):
+    """Start a module of chime in the background. Python loads modules from the current folder first, and that can be
+    the project of a stranger. So the process starts in the user's chime folder, which has no Python files."""
+    config.HOME.mkdir(parents=True, exist_ok=True)
+    subprocess.Popen([*before, sys.executable, "-m", module, *args], stdout=out, stderr=out, cwd=config.HOME, start_new_session=True)
+
+
 def render_later():
     """Render missing voices in the background. Until then the plain sounds play."""
     if (config.HOME / "models/kokoro.onnx").exists():
-        out = (config.HOME / "voices.log").open("w")
-        subprocess.Popen(["nice", "-n", "10", sys.executable, "-m", "vibenchime.voice"], stdout=out, stderr=out, start_new_session=True)
+        with (config.HOME / "voices.log").open("w") as out:
+            start("vibenchime.voice", out=out, before=("nice", "-n", "10"))
